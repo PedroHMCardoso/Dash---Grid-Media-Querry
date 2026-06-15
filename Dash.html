@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnalyticsPro - Visão Geral de Desempenho</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet" />
+</head>
+<body>
+
+  <div class="app-layout">
+
+    <aside class="sidebar">
+
+      <div class="sidebar-logo">
+        <span class="material-symbols-rounded logo-icon">bar_chart</span>
+        <span class="logo-text">AnalyticsPro</span>
+      </div>
+
+      <nav class="sidebar-nav">
+        <ul>
+          <li class="nav-item active">
+            <a href="#">
+              <span class="material-symbols-rounded">dashboard</span>
+              <span>Painel</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#">
+              <span class="material-symbols-rounded">folder_open</span>
+              <span>Projetos</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#">
+              <span class="material-symbols-rounded">task_alt</span>
+              <span>Tarefas</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#">
+              <span class="material-symbols-rounded">group</span>
+              <span>Equipe</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#">
+              <span class="material-symbols-rounded">monitoring</span>
+              <span>Relatórios</span>
+            </a>
+          </li>
+          <li class="nav-item">
+            <a href="#">
+              <span class="material-symbols-rounded">settings</span>
+              <span>Configurações</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-user">
+        <div class="user-avatar">JS</div>
+        <div class="user-info">
+          <span class="user-name">Jane Smith</span>
+          <span class="user-role">Administradora</span>
+        </div>
+        <button class="logout-btn">Sair</button>
+      </div>
+
+    </aside>
+
+    <main class="main-content">
+
+      <header class="topbar">
+
+        <form class="search-form" role="search">
+          <span class="material-symbols-rounded search-icon">search</span>
+          <input
+            type="search"
+            class="search-input"
+            placeholder="Pesquisar..."
+            aria-label="Pesquisar"
+          />
+        </form>
+
+        <div class="topbar-actions">
+          <span class="topbar-label">Notificações</span>
+          <div class="notif-wrapper">
+            <span class="material-symbols-rounded notif-icon">notifications</span>
+            <span class="notif-badge">3</span>
+          </div>
+          <div class="user-avatar topbar-avatar">JD</div>
+        </div>
+
+      </header>
+
+      <section class="dashboard-body">
+
+        <div class="page-header">
+          <div>
+            <h1 class="page-title">Visão Geral de Desempenho</h1>
+            <p class="page-subtitle">Bem-vindo à visão geral de desempenho da Analytics.</p>
+          </div>
+          <div class="page-header-actions">
+            <span class="filter-label">Filtros:</span>
+            <select class="filter-select">
+              <option>Últimos 30 Dias</option>
+              <option>Últimos 7 Dias</option>
+              <option>Últimos 90 Dias</option>
+            </select>
+            <button class="btn-primary">
+              <span class="material-symbols-rounded">add</span>
+              Novo Projeto
+            </button>
+          </div>
+        </div>
+
+        <div class="metrics-grid">
+
+          <div class="metric-card">
+            <div class="metric-info">
+              <p class="metric-label">Projetos Ativos</p>
+              <p class="metric-value">36</p>
+              <span class="metric-change positive">
+                <span class="material-symbols-rounded arrow-icon">arrow_upward</span>
+                13,66%
+              </span>
+            </div>
+            <div class="metric-icon green">
+              <span class="material-symbols-rounded">work</span>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-info">
+              <p class="metric-label">Tarefas Concluídas</p>
+              <p class="metric-value">239</p>
+              <span class="metric-change positive">
+                <span class="material-symbols-rounded arrow-icon">arrow_upward</span>
+                4,36%
+              </span>
+            </div>
+            <div class="metric-icon orange">
+              <span class="material-symbols-rounded">check_circle</span>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-info">
+              <p class="metric-label">Receita Mensal</p>
+              <p class="metric-value">R$740,1M</p>
+              <span class="metric-change positive">
+                <span class="material-symbols-rounded arrow-icon">arrow_upward</span>
+                13,25%
+              </span>
+            </div>
+            <div class="metric-icon teal">
+              <span class="material-symbols-rounded">payments</span>
+            </div>
+          </div>
+
+          <div class="metric-card">
+            <div class="metric-info">
+              <p class="metric-label">Novos Usuários</p>
+              <p class="metric-value">16</p>
+              <span class="metric-change positive">
+                <span class="material-symbols-rounded arrow-icon">arrow_upward</span>
+                3,35%
+              </span>
+            </div>
+            <div class="metric-icon blue">
+              <span class="material-symbols-rounded">person_add</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="charts-grid">
+
+          <div class="chart-card grafico-linha-card">
+            <div class="chart-card-header">
+              <h2 class="chart-title">Tendência de Receita Anual</h2>
+              <div class="chart-controls">
+                <span class="material-symbols-rounded chart-icon-small">show_chart</span>
+                <span>Vendas:</span>
+                <select class="filter-select small">
+                  <option>Últimos 30 Dias</option>
+                </select>
+              </div>
+            </div>
+            <div class="line-chart-wrapper">
+              <div class="chart-y-labels">
+                <span>$800</span>
+                <span>$600</span>
+                <span>$400</span>
+                <span>$200</span>
+                <span>$0</span>
+              </div>
+              <div class="chart-area">
+                <svg viewBox="0 0 700 200" class="line-chart-svg" aria-label="Gráfico de receita anual" preserveAspectRatio="none">
+                  <line x1="0" y1="40"  x2="700" y2="40"  stroke="#e5e7eb" stroke-width="1"/>
+                  <line x1="0" y1="80"  x2="700" y2="80"  stroke="#e5e7eb" stroke-width="1"/>
+                  <line x1="0" y1="120" x2="700" y2="120" stroke="#e5e7eb" stroke-width="1"/>
+                  <line x1="0" y1="160" x2="700" y2="160" stroke="#e5e7eb" stroke-width="1"/>
+                  <path
+                    d="M0,160 C50,140 80,110 140,90 C200,70 230,120 290,100 C350,80 380,40 440,50 C500,60 530,80 590,60 C630,50 670,30 700,20 L700,200 L0,200 Z"
+                    fill="rgba(99,102,241,0.15)"
+                  />
+                  <path
+                    d="M0,160 C50,140 80,110 140,90 C200,70 230,120 290,100 C350,80 380,40 440,50 C500,60 530,80 590,60 C630,50 670,30 700,20"
+                    fill="none"
+                    stroke="#6366f1"
+                    stroke-width="2.5"
+                  />
+                </svg>
+                <div class="chart-x-labels">
+                  <span>Jan</span><span>Fev</span><span>Mar</span>
+                  <span>Abr</span><span>Mai</span><span>Jun</span>
+                  <span>Jul</span><span>Ago</span><span>Set</span>
+                  <span>Out</span><span>Nov</span><span>Dez</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card donut-card">
+            <h2 class="chart-title">Distribuição de Tarefas por Status</h2>
+            <div class="donut-wrapper">
+              <div class="donut-chart" aria-label="Distribuição de tarefas"></div>
+            </div>
+            <div class="donut-legend">
+              <div class="legend-item">
+                <span class="legend-dot blue-dot"></span>
+                <span>Em Andamento</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot green-dot"></span>
+                <span>Concluído</span>
+              </div>
+              <div class="legend-item">
+                <span class="legend-dot orange-dot"></span>
+                <span>Pendente</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="bottom-grid">
+
+          <div class="chart-card">
+            <div class="chart-card-header">
+              <h2 class="chart-title">Projetos Recentes</h2>
+              <select class="filter-select small">
+                <option>Últimos 30 Dias</option>
+              </select>
+            </div>
+            <table class="projects-table">
+              <thead>
+                <tr>
+                  <th>Nome do Projeto</th>
+                  <th>Status</th>
+                  <th>Progresso</th>
+                  <th>Prazo</th>
+                  <th>Equipe</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Projeto Alpha</td>
+                  <td><span class="badge completed">Concluído</span></td>
+                  <td>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 100%"></div>
+                    </div>
+                  </td>
+                  <td>01-11-2023</td>
+                  <td>
+                    <div class="team-avatars">
+                      <div class="team-avatar">AN</div>
+                      <div class="team-avatar">BL</div>
+                      <div class="team-avatar">JD</div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Sistema de Design</td>
+                  <td><span class="badge in-progress">Em Andamento</span></td>
+                  <td>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 40%"></div>
+                    </div>
+                  </td>
+                  <td>15-12-2023</td>
+                  <td>
+                    <div class="team-avatars">
+                      <div class="team-avatar">CA</div>
+                      <div class="team-avatar">DS</div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Integração de API</td>
+                  <td><span class="badge pending">Pendente</span></td>
+                  <td>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 20%"></div>
+                    </div>
+                  </td>
+                  <td>20-01-2024</td>
+                  <td>
+                    <div class="team-avatars">
+                      <div class="team-avatar">EF</div>
+                    </div>
+                  </td>
+                </tr>
+                <tr>
+                  <td>Redesign do App</td>
+                  <td><span class="badge in-progress">Em Andamento</span></td>
+                  <td>
+                    <div class="progress-bar">
+                      <div class="progress-fill" style="width: 65%"></div>
+                    </div>
+                  </td>
+                  <td>05-02-2024</td>
+                  <td>
+                    <div class="team-avatars">
+                      <div class="team-avatar">GH</div>
+                      <div class="team-avatar">IJ</div>
+                      <div class="team-avatar">KL</div>
+                    </div>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="chart-card activity-card">
+            <div class="chart-card-header">
+              <h2 class="chart-title">Feed de Atividade</h2>
+              <button class="icon-btn">
+                <span class="material-symbols-rounded">more_horiz</span>
+              </button>
+            </div>
+            <ul class="activity-list">
+              <li class="activity-item">
+                <div class="user-avatar small-avatar">JD</div>
+                <div class="activity-text">
+                  <strong>Feed de Atividade</strong>
+                  <p>Nova tarefa criada no projeto Alpha</p>
+                  <span class="activity-time">3 horas atrás</span>
+                </div>
+              </tr>
+              <li class="activity-item">
+                <div class="user-avatar small-avatar">JS</div>
+                <div class="activity-text">
+                  <strong>Nova tarefa atribuída</strong>
+                  <p>Revisar o pull request do redesign</p>
+                  <span class="activity-time">5 horas atrás</span>
+                </div>
+              </tr>
+              <li class="activity-item">
+                <div class="user-avatar small-avatar">MK</div>
+                <div class="activity-text">
+                  <strong>Projeto atualizado</strong>
+                  <p>Marco do Sistema de Design atingido</p>
+                  <span class="activity-time">Ontem</span>
+                </div>
+              </tr>
+              <li class="activity-item">
+                <div class="user-avatar small-avatar">CA</div>
+                <div class="activity-text">
+                  <strong>Novo membro adicionado</strong>
+                  <p>Carlos Andrade entrou na equipe</p>
+                  <span class="activity-time">2 dias atrás</span>
+                </div>
+              </tr>
+            </ul>
+          </div>
+
+        </div>
+
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
